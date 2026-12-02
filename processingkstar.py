@@ -145,7 +145,7 @@ def process_solar_file(file_path, excel_output_folder, csv_output_folder):
 
     if 'Output power(W)' in resampled_df.columns:
         resampled_df['Energy (kWh)'] = (
-            resampled_df['Output power(W'] / 4000.0
+            resampled_df['Output power(W)'] / 4000.0
         )
 
     # Round decimal numeric columns to two decimal places
